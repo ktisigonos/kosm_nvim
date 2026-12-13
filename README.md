@@ -117,3 +117,27 @@ Every group is empty and every color null by default; the column says what `from
 
 Other syntax groups and Treesitter captures follow these through Neovim's default links
 (`Conditional` to `Statement`, `@keyword` to `Keyword`, `@lsp.type.function` to `@function`).
+
+# ☦
+
+```
+   Ὤ
+ Ὁ   Ν
+Ι̅Ϲ̅ │ Χ̅Ϲ̅
+───┼───
+ΝΙ │ ΚΑ
+   ☦
+```
+
+Εἰς δόξαν τοῦ Θεοῦ<br>
+*To the glory of God*
+
+Τῇ Ὑπεραγίᾳ Θεοτόκῳ δόξα<br>
+*Glory to the Most Holy Theotokos*
+
+Δόξα τῷ Θεῷ πάντων ἕνεκεν<br>
+*Glory to God for all things*
+
+ΑΜΗΝ
+
+☦
